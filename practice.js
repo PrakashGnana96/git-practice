@@ -1,2 +1,2 @@
-
-console.log("hello world!");
+const greet = "hello my world!"
+console.log(greet);
