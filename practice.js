@@ -1,3 +1,2 @@
-const greet = "hello my world! updated on git hub & locally"
-console.log(greet);
-//finally done
+const user = "Prakash";
+console.log("Welcome, " + user);
